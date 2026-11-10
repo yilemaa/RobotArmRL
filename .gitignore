@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+~$*
+
+# personal files, keep out of the repo
+RL_ESSAY/英文投递信息表.docx
+RL_ESSAY/similarity_report*.pdf
