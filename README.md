@@ -1,6 +1,24 @@
 # RobotArmRL — Teaching a 2-Joint Robot Arm to Reach a Moving Target
 
-A reinforcement learning group project. A 2-joint robot arm in a custom 2D simulation learns to move its fingertip onto a moving goal using **DDPG** (Deep Deterministic Policy Gradient). On top of the baseline, we added a **curiosity-driven exploration** module (an Intrinsic Curiosity Module, ICM) and compared the two.
+This project started as a course group project in reinforcement learning. A 2-joint robot arm in a custom 2D simulation learns to move its fingertip onto a moving goal using **DDPG** (Deep Deterministic Policy Gradient). On top of the baseline, the group added a **curiosity-driven exploration** module (an Intrinsic Curiosity Module, ICM). I separately studied how DDPG hyperparameters affect performance and published the results as a sole-author paper.
+
+## Publication
+
+**Yile Ma.** "Optimizing Robotic Arm Control Using Deep Deterministic Policy Gradient: An Exploration of Hyperparameter Tuning." *ITM Web of Conferences*, vol. 73, 01005 (IWADI 2024), 2025. [Paper](https://www.itm-conferences.org/articles/itmconf/abs/2025/04/itmconf_iwadi2024_01005/itmconf_iwadi2024_01005.html) · DOI: [10.1051/itmconf/20257301005](https://doi.org/10.1051/itmconf/20257301005)
+
+Key result: varying learning rate, batch size, and replay memory size, the best setting (learning rate 0.001, batch size 50, memory 30,000) reached a **76% success rate** with an average of **0.07 s per goal**.
+
+```bibtex
+@article{ma2025ddpg,
+  author  = {Ma, Yile},
+  title   = {Optimizing Robotic Arm Control Using Deep Deterministic Policy Gradient: An Exploration of Hyperparameter Tuning},
+  journal = {ITM Web of Conferences},
+  volume  = {73},
+  pages   = {01005},
+  year    = {2025},
+  doi     = {10.1051/itmconf/20257301005}
+}
+```
 
 <!-- Demo: add a GIF of the arm reaching the goal here -->
 
