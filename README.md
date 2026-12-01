@@ -20,8 +20,6 @@ Key result: varying learning rate, batch size, and replay memory size, the best 
 }
 ```
 
-<!-- Demo: add a GIF of the arm reaching the goal here -->
-
 ## What We Built
 
 - **Environment** (`final/env.py`): a 2-joint arm rendered with pyglet. The state includes joint positions and the fingertip-to-goal distance. The reward is the negative distance to the goal (a dense reward instead of a sparse hit/miss signal), and an episode ends once the fingertip stays on the goal for 50 steps.
